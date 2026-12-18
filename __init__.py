@@ -1,0 +1,1 @@
+"""Laboratory Booking Manager package."""

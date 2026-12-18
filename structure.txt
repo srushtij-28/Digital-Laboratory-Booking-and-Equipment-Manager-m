@@ -1,0 +1,37 @@
+1. Features
+- Add, update, view, and delete laboratories.
+- Register laboratory equipment.
+- Track equipment quantities and working conditions.
+- Register students.
+- Schedule laboratory sessions.
+- Assign students to practical sessions.
+- Prevent laboratory booking conflicts.
+- Check laboratory capacity.
+- Prevent duplicate student bookings.
+- Track equipment maintenance.
+- View daily and upcoming sessions.
+- Generate laboratory booking reports.
+- Export reports to CSV.
+- Store records using JSON files.
+
+2. Project Structure
+Laboratory_Booking_Manager/
+│
+├── data/
+│   ├── laboratories.json
+│   ├── equipment.json
+│   ├── students.json
+│   └── bookings.json
+│
+├── reports/
+│   └── .gitkeep
+│
+├── laboratory_manager/
+│   ├── __init__.py
+│   ├── storage.py
+│   └── manager.py
+│
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
